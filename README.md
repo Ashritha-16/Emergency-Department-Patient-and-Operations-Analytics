@@ -49,6 +49,7 @@ The project includes key performance indicators to monitor emergency department 
 Provides a consolidated overview of emergency department performance.
 
 **Key Features:**
+
 - Total Patients
 - Average Waiting Time
 - Patient Satisfaction Score
@@ -59,6 +60,8 @@ Provides a consolidated overview of emergency department performance.
 - Department Referrals
 - Interactive Year Filter and Month Slicer
 
+**Dashboard Preview:**
+
 ![Executive Overview Dashboard](images/D1_Executive_Overview.jpg)
 
 ### 2. Patient Demographics & Demand Intelligence
@@ -66,6 +69,7 @@ Provides a consolidated overview of emergency department performance.
 Focuses on understanding patient demographics and healthcare demand patterns.
 
 **Key Features:**
+
 - Total Patient Visits
 - Unique Patients
 - Average Patient Age
@@ -78,6 +82,8 @@ Focuses on understanding patient demographics and healthcare demand patterns.
 - Interactive Age, Gender, and Race Slicers
 - Date Timeline
 
+**Dashboard Preview:**
+
 ![Patient Demographics Dashboard](images/D2_Patient_Demographics.jpg)
 
 ### 3. Operational Analysis & Performance Intelligence
@@ -85,6 +91,7 @@ Focuses on understanding patient demographics and healthcare demand patterns.
 Analyzes emergency department operational patterns and patient waiting-time performance.
 
 **Key Features:**
+
 - Patient Visit Trends by Hour
 - Patient Visit Trends by Weekday
 - Monthly Patient Visit Trends
@@ -94,6 +101,8 @@ Analyzes emergency department operational patterns and patient waiting-time perf
 - Patient Waiting-Time Category Analysis
 - Patient Satisfaction Analysis by Waiting-Time Category
 
+**Dashboard Preview:**
+
 ![Operational Analysis Dashboard](images/D3_Operational_Analysis.jpg)
 
 ## 🔍 Data Preparation & Transformation
@@ -102,13 +111,13 @@ Analyzes emergency department operational patterns and patient waiting-time perf
 
 Power Query was used to import, clean, and transform the hospital emergency room dataset before loading it into the data model.
 
-![Hospital Data Power Query](images/Hospital_Data_Power_Query.jpg)
+![Hospital Data Power Query](images/Hospital%20data%20power%20query.jpg)
 
 ### 2. Calendar Table Creation
 
 A separate Calendar Table was created using Power Query, containing consecutive dates from 01 January 2023 to 31 December 2024 (731 dates). This supports date-based analysis and interactive time filtering.
 
-![Calendar Table Power Query](images/Calendar_Table_Power_Query.jpg)
+![Calendar Table Power Query](images/calender_data%20power%20query.jpg)
 
 ## 🔄 Analysis Workflow
 
@@ -142,7 +151,7 @@ The analysis of **9,216 patient records** revealed the following insights:
 ### Important Data Interpretation Notes
 
 - The dataset contains 9,216 distinct patient records.
-- Patient satisfaction scores are available for 2,517 records; the remaining records have no recorded satisfaction score.
+- Patient satisfaction scores are available for 2,517 records; the remaining 6,699 records have no recorded satisfaction score.
 - The department referral value "None" represents patients without an assigned department referral, not necessarily patients who received no care.
 - The dataset contains patient records from April 2023 to October 2024.
 
@@ -163,7 +172,7 @@ It showcases practical data analytics skills, including data cleaning, transform
 - `ER_Analytics_Dashboard.xlsx` — Excel workbook containing all three interactive dashboards and supporting analysis.
 - `Hospital Emergency Room Data.csv` — Hospital emergency room dataset used for the analysis.
 - `logo.png` — Project logo.
-- `images/` — Contains dashboard screenshots and Power Query transformation screenshots.
+- `images/` — Contains three dashboard screenshots and two Power Query screenshots.
 
 ## 📚 Dataset Source
 
